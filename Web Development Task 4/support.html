@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Support and Community</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+     <nav class="heading-menu">
+         <h3>SmartCityTech</h3>
+        <ul>
+            <li><a href="support.html">Support and Community</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+       
+    </nav>
+    
+     
+   <nav class="top-menu">
+        <ul>
+            <li><a href="HomePage.html">Home</a></li>
+            <li><a href="application.html">Applications</a></li>
+            <li><a href="resources.html">Research</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+   </nav>
+
+    <main>
+
+    <h2>Support & Community</h2>
+
+    <section>
+        <h3>Customer Support</h3>
+        <p>If you have any issues or questions, our support team is here to help.</p>
+
+        <ul>
+            <li>Email: support@smartcitytech.com</li>
+            <li>Phone: +44 123 456 789</li>
+            <li>Working Hours: 9 AM – 6 PM</li>
+        </ul>
+    </section>
+
+    <section>
+        <h3>Frequently Asked Questions (FAQs)</h3>
+
+        <ul>
+            <li><strong>What is IoT?</strong> – A network of connected devices.</li>
+            <li><strong>How does Smart City technology work?</strong> – Through sensors and data analysis.</li>
+            <li><strong>Is my data secure?</strong> – We follow security best practices.</li>
+        </ul>
+    </section>
+
+    <section>
+        <h3>Community Forum</h3>
+        <p>Join our community to discuss Smart City innovations and IoT technologies.</p>
+
+        <ul>
+            <li>Share ideas and projects</li>
+            <li>Ask questions</li>
+            <li>Collaborate with others</li>
+        </ul>
+    </section>
+
+    <section>
+        <h3>Feedback Form</h3>
+
+        <form onsubmit="return validateFeedback()">
+            Name:<br>
+            <input type="text" id="name"><br><br>
+
+            Message:<br>
+            <textarea id="message"></textarea><br><br>
+
+            <input type="submit" value="Submit Feedback">
+        </form>
+    </section>
+   </main>
+
+   <script>function validateFeedback() {
+    let name = document.getElementById("name").value;
+    let message = document.getElementById("message").value;
+
+    if (name === "" || message === "") {
+        alert("Please fill in all fields");
+        return false;
+    }
+
+    return true;
+}
+</script>
+
+<footer>
+ <div class="footer">
+        <ul>
+            <li><a href="terms.html">Terms and Privacy</a></li>
+            <li> <a href="contact.html">Contact Us</a></li>
+        </ul>
+    </div>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Page</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+     <nav class="heading-menu">
+        <h3>SmartCityTech</h3>
+        <ul>
+            <li><a href="support.html">Support and Community</a></li>
+            <li><a href="login.html">Login</a></li>
+        </ul>
+    </nav>
+    
+     
+   <nav class="top-menu">
+        <ul>
+            <li><a href="HomePage.html">Home</a></li>
+            <li><a href="application.html">Applications</a></li>
+            <li><a href="resources.html">Research</a></li>
+            <li><a href="about.html">About Us</a></li>
+        </ul>
+   </nav>
+
+<main>
+    <div class="login-card">
+    <div class="card-header">
+      <div class="brand-dot"></div>
+      <h1>Welcome <a>back</a></h1>
+      <p>Sign in to continue to your account</p>
+    </div>
+
+     <div class="card-body">
+      <div class="field">
+        <label for="email">Email address</label>
+        <div class="input-wrap">
+          <input type="email" id="email" placeholder="you@example.com">
+          
+        </div>
+        <div class="error-msg" id="emailErr">Please enter a valid email address.</div>
+      </div>
+      <div class="field">
+        <label for="password">Password</label>
+        <div class="input-wrap">
+          <input type="password" id="password" placeholder="••••••••" >
+        </div>
+        <div class="error-msg" id="pwErr">Password must be at least 8 characters.</div>
+      </div>
+
+       <button class="btn-login" id="loginBtn" type="button">
+        <span id="btnText">Sign in</span>
+        
+      </button>
+
+       <div class="row-meta">
+        <label class="remember">
+          <input type="checkbox" id="remember" /> Remember me
+        </label>
+        <a href="#" class="forgot">Forgot password?</a>
+      </div>
+     </div>
+    </div>
+      <script>
+const userName = prompt("Enter your name to continue:");
+
+if (userName) {
+    alert("Welcome, " + userName + "!");
+}
+
+const emailInput = document.getElementById('email');
+const pwInput = document.getElementById('password');
+const emailErr = document.getElementById('emailErr');
+const pwErr = document.getElementById('pwErr');
+const loginBtn = document.getElementById('loginBtn');
+const btnText = document.getElementById('btnText');
+const spinner = document.getElementById('spinner');
+const successBanner = document.getElementById('successBanner');
+
+loginBtn.addEventListener('click', () => {
+    let valid = true;
+
+    emailErr.style.display = 'none';
+    pwErr.style.display = 'none';
+
+    const emailPattern = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+    if (!emailPattern.test(emailInput.value)) {
+        emailErr.style.display = 'block';
+        valid = false;
+    }
+
+    if (pwInput.value.length < 8) {
+        pwErr.style.display = 'block';
+        valid = false;
+    }
+
+    if (valid) {
+        btnText.textContent = 'Signing in...';
+        spinner.style.display = 'inline-block';
+
+        setTimeout(() => {
+            spinner.style.display = 'none';
+            btnText.textContent = 'Sign in';
+            successBanner.style.display = 'block';
+        }, 1500);
+    }
+});
+</script>
+</main>
+
+<footer>
+<div class="footer">
+        <ul>
+            <li><a href="terms.html">Terms and Privacy</a></li>
+            <li> <a href="contact.html">Contact Us</a></li>
+        </ul>
+    </div>
+</footer>
+   
+</body>
+</html>
